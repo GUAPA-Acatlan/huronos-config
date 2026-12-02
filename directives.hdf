@@ -9,14 +9,14 @@ ContestConfig=true
 [Always]
 AllowedWebsites=all
 AllowUsbStorage=true
-AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/javac|langs/kotlinc|langs/python3|langs/pypy3|tools/konsole|programming/vscode|programming/sublime|programming/pycharm|programming/intellij|programming/eclipse|programming/codeblocks|programming/geany|
+AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/javac|langs/kotlinc|langs/python3|langs/pypy3|tools/konsole|programming/vscode|programming/sublime|programming/geany|
 Bookmarks={GitHub^https://github.com}|{Codeforces^https://codeforces.com}|
 Wallpaper=default
 
 [Event]
 AllowedWebsites=all
 AllowUsbStorage=true
-AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/javac|langs/python3|tools/konsole|programming/vscode|programming/pycharm|programming/intellij|
+AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/javac|langs/kotlinc|langs/python3|langs/pypy3|tools/konsole|programming/vscode|programming/sublime|programming/geany|
 Bookmarks={Documentación C++^https://en.cppreference.com}|{Python Docs^https://docs.python.org/3}|
 Wallpaper=default
 
@@ -25,7 +25,7 @@ Wallpaper=default
 # Nota: moj.naquadah.com.br cubre cualquier concurso alojado en ese subdominio
 AllowedWebsites=moj.naquadah.com.br|en.cppreference.com|docs.python.org|oracle.com|kotlinlang.org|translate.google.com|
 AllowUsbStorage=false
-AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/javac|langs/kotlinc|langs/python3|langs/pypy3|tools/konsole|programming/vscode|programming/sublime|programming/pycharm|programming/intellij|programming/eclipse|programming/codeblocks|programming/geany|
+AvailableSoftware=internet/chromium|internet/firefox|langs/g++|langs/gcc|langs/javac|langs/kotlinc|langs/python3|langs/pypy3|tools/konsole|programming/vscode|programming/sublime|programming/geany|
 Bookmarks={Juez MOJ^https://cnpci2026-practica.moj.naquadah.com.br/contest/}|{C++ Ref^https://en.cppreference.com}|{Traductor^https://translate.google.com}|
 Wallpaper=default
 
@@ -33,4 +33,4 @@ Wallpaper=default
 2026-12-07T09:00:00 2026-12-07T18:00:00
 
 [Contest-Times]
-2026-12-09T13:00:00 2026-12-09T18:00:00
+2026-12-02T14:10:00 2026-12-09T18:00:00
